@@ -1,0 +1,140 @@
+using Microsoft.Data.Sqlite;
+
+public class Program
+{
+    private static readonly string DataFile = Path.Combine(
+        Environment.GetFolderPath(
+            Environment.SpecialFolder.LocalApplicationData),
+        "DisasterRecovery",
+        "data.db");
+
+    static void Main(string[] args)
+    {
+        Directory.CreateDirectory(
+            Path.GetDirectoryName(DataFile)!);
+
+        var connectionString = new SqliteConnectionStringBuilder
+        {
+            DataSource = DataFile
+        }.ToString();
+
+        using var connection =
+            new SqliteConnection(connectionString);
+
+        connection.Open();
+
+        InitializeDatabase(connection);
+
+        while (true)
+        {
+            Console.WriteLine("1. Add Data");
+            Console.WriteLine("2. Show Data");
+            Console.WriteLine("3. Simulate Crash");
+            Console.WriteLine("4. Exit");
+
+            switch (Console.ReadLine())
+            {
+                case "1":
+                    Console.Write("Enter data: ");
+                    var value = Console.ReadLine();
+
+                    if (!string.IsNullOrWhiteSpace(value))
+                    {
+                        try
+                        {
+                            SaveData(connection, value);
+                            Console.WriteLine("Data saved successfully.");
+                        }
+                        catch (SqliteException ex)
+                        {
+                            Console.WriteLine(
+                                $"Save not confirmed: {ex.Message}");
+                        }
+                    }
+
+                    break;
+
+                case "2":
+                    ShowData(connection);
+                    break;
+
+                case "3":
+                    Environment.FailFast("Simulated crash");
+                    break;
+
+                case "4":
+                case null:
+                    return;
+            }
+        }
+    }
+
+    static void InitializeDatabase(SqliteConnection connection)
+    {
+        using var command = connection.CreateCommand();
+
+        command.CommandText = "PRAGMA journal_mode = WAL;";
+
+        var journalMode = command.ExecuteScalar()?.ToString();
+
+        if (!string.Equals(journalMode, "wal",
+                StringComparison.OrdinalIgnoreCase))
+        {
+            throw new InvalidOperationException(
+                "WAL mode could not be enabled.");
+        }
+
+        command.CommandText = "PRAGMA synchronous = FULL;";
+        command.ExecuteNonQuery();
+
+        command.CommandText = """
+            CREATE TABLE IF NOT EXISTS DataItems
+            (
+                Id INTEGER PRIMARY KEY,
+                Value TEXT NOT NULL
+            );
+            """;
+
+        command.ExecuteNonQuery();
+    }
+
+    static void SaveData(
+        SqliteConnection connection,
+        string value)
+    {
+        using var transaction = connection.BeginTransaction();
+
+        using var command = connection.CreateCommand();
+
+        command.Transaction = transaction;
+
+        command.CommandText = """
+            INSERT INTO DataItems (Value)
+            VALUES ($value);
+            """;
+
+        command.Parameters.AddWithValue("$value", value);
+
+        command.ExecuteNonQuery();
+
+        transaction.Commit();
+    }
+
+    static void ShowData(SqliteConnection connection)
+    {
+        using var command = connection.CreateCommand();
+
+        command.CommandText = """
+            SELECT Value
+            FROM DataItems
+            ORDER BY Id;
+            """;
+
+        using var reader = command.ExecuteReader();
+
+        while (reader.Read())
+        {
+            Console.WriteLine(reader.GetString(0));
+        }
+    }
+}

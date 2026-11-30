@@ -1,0 +1,219 @@
+{
+  "Security": {
+    "Authority": "https://identity.example.com",
+    "Issuer": "https://identity.example.com",
+    "Audience": "secure-api",
+    "RequiredScope": "secure.read",
+    "MfaAcr": "urn:example:assurance:mfa",
+    "ClockSkewSeconds": 30
+  }
+}
+
+
+public sealed class SecurityOptions
+{
+    public const string SectionName = "Security";
+
+    public string Authority { get; init; } = "";
+    public string Issuer { get; init; } = "";
+    public string Audience { get; init; } = "";
+    public string RequiredScope { get; init; } = "";
+    public string MfaAcr { get; init; } = "";
+
+    public int ClockSkewSeconds { get; init; } = 30;
+}
+
+
+
+using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.IdentityModel.Tokens;
+
+public static class AuthenticationExtensions
+{
+    public static IServiceCollection AddApiAuthentication(
+        this IServiceCollection services,
+        SecurityOptions security)
+    {
+        services
+            .AddAuthentication(
+                JwtBearerDefaults.AuthenticationScheme)
+            .AddJwtBearer(options =>
+            {
+                options.Authority = security.Authority;
+                options.Audience = security.Audience;
+
+                options.RequireHttpsMetadata = true;
+                options.MapInboundClaims = false;
+                options.IncludeErrorDetails = false;
+                options.RefreshOnIssuerKeyNotFound = true;
+
+                options.TokenValidationParameters =
+                    new TokenValidationParameters
+                    {
+                        ValidateIssuer = true,
+                        ValidIssuer = security.Issuer,
+
+                        ValidateAudience = true,
+                        ValidAudience = security.Audience,
+
+                        ValidateLifetime = true,
+                        RequireExpirationTime = true,
+
+                        ValidateIssuerSigningKey = true,
+                        RequireSignedTokens = true,
+
+                        ValidAlgorithms =
+                            new[] { SecurityAlgorithms.RsaSha256 },
+
+                        ValidTypes =
+                            new[] { "at+jwt", "application/at+jwt" },
+
+                        ClockSkew = TimeSpan.FromSeconds(
+                            security.ClockSkewSeconds),
+
+                        NameClaimType = "sub",
+                        RoleClaimType = "roles"
+                    };
+            });
+
+        return services;
+    }
+}
+
+
+
+using Microsoft.AspNetCore.Authorization;
+
+public static class AuthorizationExtensions
+{
+    public static IServiceCollection AddSecurityAuthorization(
+        this IServiceCollection services,
+        SecurityOptions security)
+    {
+        services.AddAuthorization(options =>
+        {
+            options.FallbackPolicy =
+                new AuthorizationPolicyBuilder()
+                    .RequireAuthenticatedUser()
+                    .Build();
+
+            options.AddPolicy("SecureAccess", policy =>
+            {
+                policy.RequireAuthenticatedUser();
+
+                policy.RequireAssertion(context =>
+                    context.User.FindAll("scope")
+                        .SelectMany(c => c.Value.Split(
+                            ' ',
+                            StringSplitOptions.RemoveEmptyEntries))
+                        .Contains(
+                            security.RequiredScope,
+                            StringComparer.Ordinal));
+            });
+
+            options.AddPolicy("RequireMfa", policy =>
+            {
+                policy.RequireAuthenticatedUser();
+                policy.RequireClaim("acr", security.MfaAcr);
+            });
+
+            options.AddPolicy("Administrator", policy =>
+            {
+                policy.RequireAuthenticatedUser();
+                policy.RequireRole("Admin");
+            });
+        });
+
+        return services;
+    }
+}
+
+
+
+var builder = WebApplication.CreateBuilder(args);
+
+var security = builder.Configuration
+    .GetRequiredSection(SecurityOptions.SectionName)
+    .Get<SecurityOptions>()
+    ?? throw new InvalidOperationException(
+        "Security configuration is missing.");
+
+if (!Uri.TryCreate(security.Authority,
+        UriKind.Absolute, out var authority)
+    || authority.Scheme != Uri.UriSchemeHttps
+    || !Uri.TryCreate(security.Issuer,
+        UriKind.Absolute, out var issuer)
+    || issuer.Scheme != Uri.UriSchemeHttps
+    || string.IsNullOrWhiteSpace(security.Audience)
+    || string.IsNullOrWhiteSpace(security.RequiredScope)
+    || string.IsNullOrWhiteSpace(security.MfaAcr)
+    || security.ClockSkewSeconds is < 0 or > 60)
+{
+    throw new InvalidOperationException(
+        "Invalid security configuration.");
+}
+
+builder.Services.AddApiAuthentication(security);
+builder.Services.AddSecurityAuthorization(security);
+
+var app = builder.Build();
+
+if (!app.Environment.IsDevelopment())
+{
+    app.UseHsts();
+}
+
+app.UseHttpsRedirection();
+
+app.UseAuthentication();
+app.UseAuthorization();
+
+app.MapGet("/secure", () => "Secure endpoint")
+    .RequireAuthorization("SecureAccess");
+
+app.MapGet("/secure/sensitive", () => "MFA verified")
+    .RequireAuthorization("SecureAccess", "RequireMfa");
+
+app.MapGet("/admin", () => "Administrator endpoint")
+    .RequireAuthorization(
+        "SecureAccess",
+        "Administrator",
+        "RequireMfa");
+
+app.Run();
+
+
+
+builder.Services
+    .AddAuthentication(options =>
+    {
+        options.DefaultScheme = "Session";
+        options.DefaultChallengeScheme = "oidc";
+    })
+    .AddCookie("Session", options =>
+    {
+        options.Cookie.Name = "__Host-Session";
+        options.Cookie.HttpOnly = true;
+        options.Cookie.SecurePolicy = CookieSecurePolicy.Always;
+        options.Cookie.SameSite = SameSiteMode.Lax;
+        options.Cookie.Path = "/";
+
+        options.ExpireTimeSpan = TimeSpan.FromMinutes(30);
+        options.SlidingExpiration = false;
+    })
+    .AddOpenIdConnect("oidc", options =>
+    {
+        options.Authority = configuration["Security:Authority"];
+        options.ClientId = configuration["Security:ClientId"];
+        options.ClientSecret =
+            configuration["Security:ClientSecret"];
+
+        options.SignInScheme = "Session";
+        options.ResponseType = "code";
+        options.UsePkce = true;
+        options.RequireHttpsMetadata = true;
+        options.SaveTokens = false;
+    });
+	
+	
+	
