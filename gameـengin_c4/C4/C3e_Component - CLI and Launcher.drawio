@@ -1,0 +1,163 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device"><diagram id="p6" name="C3e_Component - CLI and Launcher">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2400" pageHeight="1400" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t" value="[Component] Nova CLI (build &amp; packaging) and Launcher (installation &amp; update)" style="text;html=1;align=left;verticalAlign=top;fontSize=22;fontStyle=1;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="20" y="10" width="1600" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="b2" value="&lt;b style=&quot;font-size:14px&quot;&gt;Launcher &amp; Updater&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px&quot;&gt;[Container: .NET 10, Avalonia]&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;fillColor=none;strokeColor=#666666;fontColor=#333333;align=left;verticalAlign=bottom;spacing=10;arcSize=20;absoluteArcSize=1;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="1330" y="200" width="1000" height="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="b1" value="&lt;b style=&quot;font-size:14px&quot;&gt;Nova CLI&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px&quot;&gt;[Container: .NET global tool]&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;fillColor=none;strokeColor=#666666;fontColor=#333333;align=left;verticalAlign=bottom;spacing=10;arcSize=20;absoluteArcSize=1;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="300" y="200" width="960" height="1000" as="geometry" />
+        </mxCell>
+        <mxCell id="lg" value="&lt;b&gt;Legend&lt;/b&gt;" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFF8DC;strokeColor=#C9B458;fontColor=#333333;align=left;verticalAlign=top;spacing=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="2100" y="20" width="270" height="234" as="geometry" />
+        </mxCell>
+        <mxCell id="lg0" value="Person" style="rounded=1;html=1;fillColor=#083F75;fontColor=#ffffff;strokeColor=#06315C;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="2110" y="50" width="250" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="lg1" value="Software System (in scope)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1061B0;fontColor=#ffffff;strokeColor=#0D5091;arcSize=10;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="2110" y="84" width="250" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="lg2" value="Container" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="2110" y="118" width="250" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="lg3" value="Container (data store)" style="shape=cylinder3;size=14;boundedLbl=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="2110" y="152" width="250" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="lg4" value="Component" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#63BEF2;fontColor=#ffffff;strokeColor=#2086C9;arcSize=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="2110" y="186" width="250" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="lg5" value="External System" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8C8496;fontColor=#ffffff;strokeColor=#736782;arcSize=10;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="2110" y="220" width="250" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="doc" value="&lt;b style=&quot;font-size:14px&quot;&gt;Environment Doctor&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Component: nova doctor]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Checks .NET SDK, GPU API support, disk, signing certs.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#63BEF2;fontColor=#ffffff;strokeColor=#2086C9;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="340" y="250" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="scf" value="&lt;b style=&quot;font-size:14px&quot;&gt;Project Scaffolder&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Component: dotnet new templates]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Game, server, plugin templates; CPM + Directory.Build.props.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#63BEF2;fontColor=#ffffff;strokeColor=#2086C9;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="640" y="250" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="cook" value="&lt;b style=&quot;font-size:14px&quot;&gt;Asset Cooker&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Component: Per-platform]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Texture compression (BC7/ASTC), shaders SPIR-V → MSL/DXIL.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#63BEF2;fontColor=#ffffff;strokeColor=#2086C9;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="940" y="250" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="bld" value="&lt;b style=&quot;font-size:14px&quot;&gt;Build Orchestrator&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Component: dotnet publish]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;RIDs win-x64/arm64, linux-x64/arm64, osx-x64/arm64; self-contained, R2R, trimmed.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#63BEF2;fontColor=#ffffff;strokeColor=#2086C9;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="340" y="560" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="pkg" value="&lt;b style=&quot;font-size:14px&quot;&gt;Packager&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Component: MSIX / AppImage / Flatpak / .app/.pkg]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Universal macOS binary, per-OS installers.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#63BEF2;fontColor=#ffffff;strokeColor=#2086C9;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="640" y="560" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="sig" value="&lt;b style=&quot;font-size:14px&quot;&gt;Signer &amp; Notarizer&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Component: signtool, codesign, notarytool]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Signs binaries; notarizes &amp; staples macOS.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#63BEF2;fontColor=#ffffff;strokeColor=#2086C9;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="940" y="560" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="sbom" value="&lt;b style=&quot;font-size:14px&quot;&gt;SBOM &amp; Provenance&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Component: CycloneDX, SLSA]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Supply-chain attestations.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#63BEF2;fontColor=#ffffff;strokeColor=#2086C9;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="340" y="870" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="pubr" value="&lt;b style=&quot;font-size:14px&quot;&gt;Release Publisher&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Component: Resumable upload]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Uploads chunks + manifest to Content Service.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#63BEF2;fontColor=#ffffff;strokeColor=#2086C9;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="640" y="870" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="aspire" value="&lt;b style=&quot;font-size:14px&quot;&gt;Local Stack Runner&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Component: .NET Aspire AppHost]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;One command: local Identity, Postgres, Valkey, game server.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#63BEF2;fontColor=#ffffff;strokeColor=#2086C9;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="940" y="870" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="boot" value="&lt;b style=&quot;font-size:14px&quot;&gt;Bootstrap Installer&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Component: winget / Homebrew / Flathub]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Per-user install, no admin rights needed.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#63BEF2;fontColor=#ffffff;strokeColor=#2086C9;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="1370" y="250" width="270" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="pre" value="&lt;b style=&quot;font-size:14px&quot;&gt;Prerequisite Checker&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Component: C#]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;OS version, GPU/driver, disk space; clear remediation.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#63BEF2;fontColor=#ffffff;strokeColor=#2086C9;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="1690" y="250" width="270" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="mf" value="&lt;b style=&quot;font-size:14px&quot;&gt;Manifest Verifier&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Component: TUF-style, Ed25519]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Signature, expiry, rollback/freeze protection.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#63BEF2;fontColor=#ffffff;strokeColor=#2086C9;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="2010" y="250" width="270" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="dl" value="&lt;b style=&quot;font-size:14px&quot;&gt;Download Manager&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Component: HTTP range]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Chunked, resumable, content-addressed, CDN failover.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#63BEF2;fontColor=#ffffff;strokeColor=#2086C9;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="1370" y="560" width="270" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="dp" value="&lt;b style=&quot;font-size:14px&quot;&gt;Delta Patcher&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Component: Chunk dedupe]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Downloads only changed chunks.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#63BEF2;fontColor=#ffffff;strokeColor=#2086C9;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="1690" y="560" width="270" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="slot" value="&lt;b style=&quot;font-size:14px&quot;&gt;Install Slot Manager&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Component: A/B slots]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Atomic switch, automatic rollback on failed start.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#63BEF2;fontColor=#ffffff;strokeColor=#2086C9;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="2010" y="560" width="270" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="rep" value="&lt;b style=&quot;font-size:14px&quot;&gt;Verify &amp; Repair&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Component: SHA-256]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Rehashes files, re-downloads corrupt chunks.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#63BEF2;fontColor=#ffffff;strokeColor=#2086C9;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="1370" y="870" width="270" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="sup" value="&lt;b style=&quot;font-size:14px&quot;&gt;Game Process Supervisor&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Component: C#]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Launches game, passes auth via IPC, offers safe mode after crash.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#63BEF2;fontColor=#ffffff;strokeColor=#2086C9;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="1690" y="870" width="270" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="lau" value="&lt;b style=&quot;font-size:14px&quot;&gt;Auth Client&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Component: OIDC + PKCE]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;System browser + loopback redirect.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#63BEF2;fontColor=#ffffff;strokeColor=#2086C9;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="2010" y="870" width="270" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="dev" value="&lt;b style=&quot;font-size:14px&quot;&gt;Game Developer&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Person]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Runs nova build/publish.&lt;/span&gt;" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;" vertex="1" parent="1">
+          <mxGeometry x="20" y="250" width="200" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="ply" value="&lt;b style=&quot;font-size:14px&quot;&gt;Player&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Person]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Installs games.&lt;/span&gt;" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;" vertex="1" parent="1">
+          <mxGeometry x="20" y="850" width="200" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="content" value="&lt;b style=&quot;font-size:14px&quot;&gt;Build &amp; Content Service&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: ASP.NET Core]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Stores releases.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="560" y="1250" width="260" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="dist" value="&lt;b style=&quot;font-size:14px&quot;&gt;Distribution &amp; CDN&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[External System]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Serves chunks.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8C8496;fontColor=#ffffff;strokeColor=#736782;arcSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1700" y="1250" width="260" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="sign2" value="&lt;b style=&quot;font-size:14px&quot;&gt;Code Signing &amp; Notarization&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[External System]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Signing services.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8C8496;fontColor=#ffffff;strokeColor=#736782;arcSize=10;" vertex="1" parent="1">
+          <mxGeometry x="900" y="1250" width="260" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="3e-e33" value="&lt;b&gt;nova doctor&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="dev" target="doc">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="3e-e34" value="&lt;b&gt;nova build&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="dev" target="bld">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="3e-e35" value="&lt;b&gt;Cooks assets&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="bld" target="cook">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="3e-e36" value="&lt;b&gt;Hands binaries&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="bld" target="pkg">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="3e-e37" value="&lt;b&gt;Signs&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="pkg" target="sig">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="3e-e38" value="&lt;b&gt;Notarize / sign&lt;/b&gt;&lt;br&gt;[HTTPS]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="sig" target="sign2">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="3e-e39" value="&lt;b&gt;Generates&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="pkg" target="sbom">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="3e-e40" value="&lt;b&gt;Publishes&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="pkg" target="pubr">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="3e-e41" value="&lt;b&gt;Uploads&lt;/b&gt;&lt;br&gt;[HTTPS]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="pubr" target="content">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="3e-e42" value="&lt;b&gt;Installs&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="ply" target="boot">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="3e-e43" value="&lt;b&gt;Checks&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="boot" target="pre">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="3e-e44" value="&lt;b&gt;Approved file list&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="mf" target="dl">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="3e-e45" value="&lt;b&gt;Chunks&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="dl" target="dp">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="3e-e46" value="&lt;b&gt;Writes inactive slot&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="dp" target="slot">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="3e-e47" value="&lt;b&gt;Activates&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="slot" target="sup">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="3e-e48" value="&lt;b&gt;Downloads&lt;/b&gt;&lt;br&gt;[HTTPS]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="dl" target="dist">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="3e-e49" value="&lt;b&gt;Re-downloads&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="rep" target="dl">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="3e-e50" value="&lt;b&gt;Gets token&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="sup" target="lau">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  </mxfile>

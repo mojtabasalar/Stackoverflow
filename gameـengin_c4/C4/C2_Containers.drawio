@@ -1,0 +1,268 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device"><diagram id="p1" name="C2_Containers">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2700" pageHeight="1900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t" value="[Container] NovaEngine Platform" style="text;html=1;align=left;verticalAlign=top;fontSize=22;fontStyle=1;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="20" y="10" width="1600" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="bpl" value="&lt;b style=&quot;font-size:14px&quot;&gt;Online Services Platform&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px&quot;&gt;[Kubernetes, primary + DR region]&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;fillColor=none;strokeColor=#666666;fontColor=#333333;align=left;verticalAlign=bottom;spacing=10;arcSize=20;absoluteArcSize=1;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="790" y="270" width="1500" height="1580" as="geometry" />
+        </mxCell>
+        <mxCell id="bpd" value="&lt;b style=&quot;font-size:14px&quot;&gt;Player Device&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px&quot;&gt;[Windows / Linux / macOS, x64 &amp; arm64]&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;fillColor=none;strokeColor=#666666;fontColor=#333333;align=left;verticalAlign=bottom;spacing=10;arcSize=20;absoluteArcSize=1;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="780" width="680" height="470" as="geometry" />
+        </mxCell>
+        <mxCell id="bws" value="&lt;b style=&quot;font-size:14px&quot;&gt;Developer Workstation&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px&quot;&gt;[Windows / Linux / macOS]&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;fillColor=none;strokeColor=#666666;fontColor=#333333;align=left;verticalAlign=bottom;spacing=10;arcSize=20;absoluteArcSize=1;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="270" width="680" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="lg" value="&lt;b&gt;Legend&lt;/b&gt;" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFF8DC;strokeColor=#C9B458;fontColor=#333333;align=left;verticalAlign=top;spacing=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="2400" y="20" width="270" height="234" as="geometry" />
+        </mxCell>
+        <mxCell id="lg0" value="Person" style="rounded=1;html=1;fillColor=#083F75;fontColor=#ffffff;strokeColor=#06315C;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="2410" y="50" width="250" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="lg1" value="Software System (in scope)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1061B0;fontColor=#ffffff;strokeColor=#0D5091;arcSize=10;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="2410" y="84" width="250" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="lg2" value="Container" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="2410" y="118" width="250" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="lg3" value="Container (data store)" style="shape=cylinder3;size=14;boundedLbl=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="2410" y="152" width="250" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="lg4" value="Component" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#63BEF2;fontColor=#ffffff;strokeColor=#2086C9;arcSize=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="2410" y="186" width="250" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="lg5" value="External System" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8C8496;fontColor=#ffffff;strokeColor=#736782;arcSize=10;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="2410" y="220" width="250" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="dev" value="&lt;b style=&quot;font-size:14px&quot;&gt;Game Developer&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Person]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Builds and publishes games.&lt;/span&gt;" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;" vertex="1" parent="1">
+          <mxGeometry x="260" y="60" width="200" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="ply" value="&lt;b style=&quot;font-size:14px&quot;&gt;Player&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Person]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Plays games.&lt;/span&gt;" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;" vertex="1" parent="1">
+          <mxGeometry x="260" y="560" width="200" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="ops" value="&lt;b style=&quot;font-size:14px&quot;&gt;Operator / DPO&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Person]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Operates the platform.&lt;/span&gt;" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;" vertex="1" parent="1">
+          <mxGeometry x="860" y="60" width="200" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="editor" value="&lt;b style=&quot;font-size:14px&quot;&gt;Nova Editor&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: .NET 10, Avalonia UI]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Scene/asset editing, play-in-editor, C# hot reload (collectible ALC).&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="70" y="300" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="cli" value="&lt;b style=&quot;font-size:14px&quot;&gt;Nova CLI&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: .NET global tool]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Scaffold, cook assets, build per RID, package, sign, publish; device-flow login.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="420" y="300" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="launcher" value="&lt;b style=&quot;font-size:14px&quot;&gt;Launcher &amp; Updater&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: .NET 10, Avalonia]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Installs/updates games; verifies signed manifests; delta patch; A/B slots with rollback; login (PKCE).&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="70" y="810" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="client" value="&lt;b style=&quot;font-size:14px&quot;&gt;Game Client&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: Self-contained .NET 10 + Nova Runtime]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Rendering (Vulkan/Metal/D3D12), physics (Bepu), prediction &amp; reconciliation, reconnect.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="420" y="810" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="local" value="&lt;b style=&quot;font-size:14px&quot;&gt;Local Store&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: Data Store: SQLite + OS keychain]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Offline journal (outbox), cache, save snapshots; tokens in DPAPI/Keychain/libsecret.&lt;/span&gt;" style="shape=cylinder3;size=14;boundedLbl=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;" vertex="1" parent="1">
+          <mxGeometry x="245" y="1040" width="260" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="portal" value="&lt;b style=&quot;font-size:14px&quot;&gt;Developer &amp; Ops Portal&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: Blazor Web App]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Game registration, client IDs, releases, account admin, retention policies, audit view.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="830" y="310" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="gw" value="&lt;b style=&quot;font-size:14px&quot;&gt;API Gateway&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: YARP, ASP.NET Core]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;TLS, JWT validation, rate limiting, routing, request size limits.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="830" y="570" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="content" value="&lt;b style=&quot;font-size:14px&quot;&gt;Build &amp; Content Service&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: ASP.NET Core]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Release upload, signed TUF-style manifests, publish to CDN.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="830" y="830" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="gs" value="&lt;b style=&quot;font-size:14px&quot;&gt;Dedicated Game Server Fleet&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: Headless .NET 10 + Nova Runtime, Agones]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Authoritative simulation, encrypted UDP, state checkpoints, reconnect.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="830" y="1090" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="obs" value="&lt;b style=&quot;font-size:14px&quot;&gt;Observability Stack&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: OTel Collector, Prometheus, Loki, Tempo, Grafana]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Metrics, logs, traces, crash dumps, SLO alerts.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="830" y="1350" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="idn" value="&lt;b style=&quot;font-size:14px&quot;&gt;Identity Service&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: ASP.NET Core + OpenIddict]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;OIDC/OAuth 2.1, PKCE, device flow, MFA/passkeys, refresh rotation, join tickets.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="310" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="pds" value="&lt;b style=&quot;font-size:14px&quot;&gt;Player Data Service&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: ASP.NET Core Web API]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Profiles, inventory, progression, cloud saves, DSAR export/erase; idempotent writes.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="570" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="mm" value="&lt;b style=&quot;font-size:14px&quot;&gt;Matchmaking &amp; Session Service&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: ASP.NET Core + SignalR]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Lobbies, tickets, server allocation, reconnect tokens.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="830" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="mq" value="&lt;b style=&quot;font-size:14px&quot;&gt;Message Broker&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: Data Store: RabbitMQ quorum queues]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Domain events: MatchEnded, ErasureRequested, DataPurged …&lt;/span&gt;" style="shape=cylinder3;size=14;boundedLbl=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="1090" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="dls" value="&lt;b style=&quot;font-size:14px&quot;&gt;Data Lifecycle Service&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: .NET Worker + Quartz.NET]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Retention policies, archival, purge, crypto-shredding, legal hold, deletion evidence.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="1350" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="kms" value="&lt;b style=&quot;font-size:14px&quot;&gt;Secrets &amp; Key Management&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: Data Store: OpenBao / Vault (Transit)]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Token-signing keys, per-user DEKs, manifest keys, dynamic DB creds.&lt;/span&gt;" style="shape=cylinder3;size=14;boundedLbl=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;" vertex="1" parent="1">
+          <mxGeometry x="1550" y="310" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="db" value="&lt;b style=&quot;font-size:14px&quot;&gt;Operational Databases&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: Data Store: PostgreSQL 17 (CloudNativePG)]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;One database per service; PITR; sync replica + cross-region replica.&lt;/span&gt;" style="shape=cylinder3;size=14;boundedLbl=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;" vertex="1" parent="1">
+          <mxGeometry x="1550" y="570" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="cache" value="&lt;b style=&quot;font-size:14px&quot;&gt;Session Cache&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: Data Store: Valkey cluster]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Presence, matchmaking tickets, game checkpoints, revocation list, rate limits.&lt;/span&gt;" style="shape=cylinder3;size=14;boundedLbl=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;" vertex="1" parent="1">
+          <mxGeometry x="1550" y="830" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="cstore" value="&lt;b style=&quot;font-size:14px&quot;&gt;Content Storage&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: Data Store: S3-compatible object storage]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Game builds, asset bundles, manifests, crash dumps.&lt;/span&gt;" style="shape=cylinder3;size=14;boundedLbl=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;" vertex="1" parent="1">
+          <mxGeometry x="1550" y="1090" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="arch" value="&lt;b style=&quot;font-size:14px&quot;&gt;Archive &amp; Backup Vault&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: Data Store: Object storage, Object Lock (WORM), other region]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Encrypted Parquet archives, DB base backups + WAL, Raft snapshots.&lt;/span&gt;" style="shape=cylinder3;size=14;boundedLbl=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;" vertex="1" parent="1">
+          <mxGeometry x="1550" y="1350" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="audit" value="&lt;b style=&quot;font-size:14px&quot;&gt;Audit Log Store&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: Data Store: PostgreSQL append-only, hash-chained]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Auth events, admin actions, deletion evidence.&lt;/span&gt;" style="shape=cylinder3;size=14;boundedLbl=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;" vertex="1" parent="1">
+          <mxGeometry x="1910" y="570" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="idp" value="&lt;b style=&quot;font-size:14px&quot;&gt;External Identity Providers&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[External System]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Google, Microsoft, Apple, Steam.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8C8496;fontColor=#ffffff;strokeColor=#736782;arcSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1550" y="40" width="240" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="mail" value="&lt;b style=&quot;font-size:14px&quot;&gt;Email / SMS Gateway&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[External System]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Codes &amp; notifications.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8C8496;fontColor=#ffffff;strokeColor=#736782;arcSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1910" y="40" width="240" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="sign" value="&lt;b style=&quot;font-size:14px&quot;&gt;Code Signing &amp; Notarization&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[External System]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Authenticode, Apple Notary.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8C8496;fontColor=#ffffff;strokeColor=#736782;arcSize=10;" vertex="1" parent="1">
+          <mxGeometry x="420" y="40" width="240" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="dist" value="&lt;b style=&quot;font-size:14px&quot;&gt;Distribution Channels &amp; CDN&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[External System]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;CDN, NuGet, winget, Homebrew, Flathub.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8C8496;fontColor=#ffffff;strokeColor=#736782;arcSize=10;" vertex="1" parent="1">
+          <mxGeometry x="70" y="1350" width="260" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="gpu" value="&lt;b style=&quot;font-size:14px&quot;&gt;OS &amp; GPU Drivers&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[External System]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Vulkan / Metal / D3D12.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8C8496;fontColor=#ffffff;strokeColor=#736782;arcSize=10;" vertex="1" parent="1">
+          <mxGeometry x="420" y="1350" width="260" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="pager" value="&lt;b style=&quot;font-size:14px&quot;&gt;Incident Management&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[External System]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;On-call paging.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8C8496;fontColor=#ffffff;strokeColor=#736782;arcSize=10;" vertex="1" parent="1">
+          <mxGeometry x="830" y="1640" width="260" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce41" value="&lt;b&gt;Designs scenes, writes C#&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="dev" target="editor">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce42" value="&lt;b&gt;Builds &amp; publishes&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="dev" target="cli">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce43" value="&lt;b&gt;Registers games, releases&lt;/b&gt;&lt;br&gt;[HTTPS]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="dev" target="portal">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce44" value="&lt;b&gt;Manages accounts, policies, DR&lt;/b&gt;&lt;br&gt;[HTTPS + MFA]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="ops" target="portal">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce45" value="&lt;b&gt;Installs &amp; launches games&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="ply" target="launcher">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce46" value="&lt;b&gt;Plays&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="ply" target="client">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce47" value="&lt;b&gt;Invokes build pipeline&lt;/b&gt;&lt;br&gt;[process]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="editor" target="cli">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce48" value="&lt;b&gt;Signs &amp; notarizes&lt;/b&gt;&lt;br&gt;[HTTPS]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="cli" target="sign">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce49" value="&lt;b&gt;Uploads builds; device login&lt;/b&gt;&lt;br&gt;[HTTPS]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="cli" target="gw">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce50" value="&lt;b&gt;Login, manifests, updates&lt;/b&gt;&lt;br&gt;[HTTPS]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="launcher" target="gw">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce51" value="&lt;b&gt;Downloads chunks &amp; patches&lt;/b&gt;&lt;br&gt;[HTTPS]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="launcher" target="dist">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce52" value="&lt;b&gt;Verifies &amp; launches&lt;/b&gt;&lt;br&gt;[process / IPC]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="launcher" target="client">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce53" value="&lt;b&gt;Stores tokens, install state&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="launcher" target="local">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce54" value="&lt;b&gt;Journals offline actions&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="client" target="local">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce55" value="&lt;b&gt;Calls APIs&lt;/b&gt;&lt;br&gt;[HTTPS/WSS + JWT]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="client" target="gw">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce56" value="&lt;b&gt;Inputs ↔ snapshots&lt;/b&gt;&lt;br&gt;[UDP, AEAD-encrypted]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="client" target="gs">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce57" value="&lt;b&gt;Renders&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="client" target="gpu">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce58" value="&lt;b&gt;Calls admin APIs&lt;/b&gt;&lt;br&gt;[HTTPS + staff JWT]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="portal" target="gw">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce59" value="&lt;b&gt;Routes /connect/*&lt;/b&gt;&lt;br&gt;[HTTPS]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="gw" target="idn">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce60" value="&lt;b&gt;Routes /players/*&lt;/b&gt;&lt;br&gt;[HTTPS]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="gw" target="pds">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce61" value="&lt;b&gt;Routes /match/*&lt;/b&gt;&lt;br&gt;[HTTPS/WSS]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="gw" target="mm">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce62" value="&lt;b&gt;Routes /releases/*&lt;/b&gt;&lt;br&gt;[HTTPS]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="gw" target="content">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce63" value="&lt;b&gt;Federates login&lt;/b&gt;&lt;br&gt;[OIDC]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="idn" target="idp">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce64" value="&lt;b&gt;Sends OTP / verification&lt;/b&gt;&lt;br&gt;[HTTPS]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="idn" target="mail">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce65" value="&lt;b&gt;Signs tokens (key rotation)&lt;/b&gt;&lt;br&gt;[Transit API]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="idn" target="kms">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce66" value="&lt;b&gt;Users, credentials (Argon2id)&lt;/b&gt;&lt;br&gt;[EF Core / Npgsql]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="idn" target="db">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce67" value="&lt;b&gt;Writes auth events&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="idn" target="audit">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce68" value="&lt;b&gt;Reads/writes + outbox&lt;/b&gt;&lt;br&gt;[EF Core]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="pds" target="db">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce69" value="&lt;b&gt;Encrypts PII with per-user DEK&lt;/b&gt;&lt;br&gt;[Transit API]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="pds" target="kms">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce70" value="&lt;b&gt;Publishes / consumes events&lt;/b&gt;&lt;br&gt;[AMQP 0-9-1]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="pds" target="mq">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce71" value="&lt;b&gt;Tickets, lobbies, reconnect tokens&lt;/b&gt;&lt;br&gt;[RESP]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="mm" target="cache">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce72" value="&lt;b&gt;Allocates game server&lt;/b&gt;&lt;br&gt;[Agones Allocation API]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="mm" target="gs">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce73" value="&lt;b&gt;Exchanges for join ticket&lt;/b&gt;&lt;br&gt;[RFC 8693]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="mm" target="idn">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce74" value="&lt;b&gt;Checkpoints match state&lt;/b&gt;&lt;br&gt;[RESP]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="gs" target="cache">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce75" value="&lt;b&gt;Publishes MatchEnded&lt;/b&gt;&lt;br&gt;[AMQP]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="gs" target="mq">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce76" value="&lt;b&gt;Stores builds &amp; manifests&lt;/b&gt;&lt;br&gt;[S3 API]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="content" target="cstore">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce77" value="&lt;b&gt;Publishes to CDN&lt;/b&gt;&lt;br&gt;[HTTPS]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="content" target="dist">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce78" value="&lt;b&gt;Consumes ErasureRequested&lt;/b&gt;&lt;br&gt;[AMQP]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="dls" target="mq">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce79" value="&lt;b&gt;Purges / extracts expired data&lt;/b&gt;&lt;br&gt;[Npgsql]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="dls" target="db">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce80" value="&lt;b&gt;Writes encrypted archives&lt;/b&gt;&lt;br&gt;[S3 API]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="dls" target="arch">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce81" value="&lt;b&gt;Destroys DEKs (crypto-shred)&lt;/b&gt;&lt;br&gt;[Transit API]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="dls" target="kms">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce82" value="&lt;b&gt;Writes deletion evidence&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="dls" target="audit">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce83" value="&lt;b&gt;WAL archiving &amp; base backups&lt;/b&gt;&lt;br&gt;[Barman Cloud]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="db" target="arch">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="2-Ce84" value="&lt;b&gt;Sends alerts&lt;/b&gt;&lt;br&gt;[HTTPS]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="obs" target="pager">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n1" value="&lt;b&gt;Cross-cutting&lt;/b&gt;&lt;br&gt;• Every service exports OpenTelemetry to the Observability Stack.&lt;br&gt;• Every service reads secrets from Secrets &amp; KMS.&lt;br&gt;• Service-to-service traffic uses mTLS (Linkerd) + OAuth client credentials.&lt;br&gt;• All containers run in both regions (see Deployment)." style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFF8DC;strokeColor=#C9B458;fontColor=#333333;align=left;verticalAlign=top;spacing=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1910" y="830" width="300" height="170" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  </mxfile>

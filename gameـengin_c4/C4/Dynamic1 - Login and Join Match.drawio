@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device"><diagram id="p8" name="Dynamic1 - Login and Join Match">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2300" pageHeight="1300" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t" value="[Dynamic] Player login (OIDC + PKCE) and joining a match" style="text;html=1;align=left;verticalAlign=top;fontSize=22;fontStyle=1;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="20" y="10" width="1600" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lg" value="&lt;b&gt;Legend&lt;/b&gt;" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFF8DC;strokeColor=#C9B458;fontColor=#333333;align=left;verticalAlign=top;spacing=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="2000" y="20" width="270" height="234" as="geometry" />
+        </mxCell>
+        <mxCell id="lg0" value="Person" style="rounded=1;html=1;fillColor=#083F75;fontColor=#ffffff;strokeColor=#06315C;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="2010" y="50" width="250" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="lg1" value="Software System (in scope)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1061B0;fontColor=#ffffff;strokeColor=#0D5091;arcSize=10;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="2010" y="84" width="250" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="lg2" value="Container" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="2010" y="118" width="250" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="lg3" value="Container (data store)" style="shape=cylinder3;size=14;boundedLbl=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="2010" y="152" width="250" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="lg4" value="Component" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#63BEF2;fontColor=#ffffff;strokeColor=#2086C9;arcSize=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="2010" y="186" width="250" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="lg5" value="External System" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8C8496;fontColor=#ffffff;strokeColor=#736782;arcSize=10;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="2010" y="220" width="250" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="ply" value="&lt;b style=&quot;font-size:14px&quot;&gt;Player&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Person]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;&lt;/span&gt;" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="80" width="200" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="launcher" value="&lt;b style=&quot;font-size:14px&quot;&gt;Launcher&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="400" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="local" value="&lt;b style=&quot;font-size:14px&quot;&gt;Local Store&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: Data Store: OS keychain]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;&lt;/span&gt;" style="shape=cylinder3;size=14;boundedLbl=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;" vertex="1" parent="1">
+          <mxGeometry x="40" y="800" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="idn" value="&lt;b style=&quot;font-size:14px&quot;&gt;Identity Service&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="800" y="80" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="idp" value="&lt;b style=&quot;font-size:14px&quot;&gt;External IdP&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[External System]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;(optional)&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8C8496;fontColor=#ffffff;strokeColor=#736782;arcSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1400" y="80" width="240" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="client" value="&lt;b style=&quot;font-size:14px&quot;&gt;Game Client&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="500" y="800" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="gw" value="&lt;b style=&quot;font-size:14px&quot;&gt;API Gateway&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="800" y="450" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="mm" value="&lt;b style=&quot;font-size:14px&quot;&gt;Matchmaking&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="450" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="agc" value="&lt;b style=&quot;font-size:14px&quot;&gt;Agones Fleet&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="1800" y="450" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="gs" value="&lt;b style=&quot;font-size:14px&quot;&gt;Game Server&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="900" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="5a-e18" value="&lt;b&gt;1. Clicks 'Sign in'&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#B03030;endFill=1;strokeColor=#B03030;endSize=12;jumpStyle=arc;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="ply" target="launcher">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="5a-e19" value="&lt;b&gt;2. Opens system browser: /authorize (PKCE S256, state, nonce)&lt;/b&gt;&lt;br&gt;[HTTPS]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#B03030;endFill=1;strokeColor=#B03030;endSize=12;jumpStyle=arc;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="launcher" target="idn">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="5a-e20" value="&lt;b&gt;3. Optional federated login + MFA&lt;/b&gt;&lt;br&gt;[OIDC]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#B03030;endFill=1;strokeColor=#B03030;endSize=12;jumpStyle=arc;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="idn" target="idp">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="5a-e21" value="&lt;b&gt;4. Code → loopback redirect 127.0.0.1&lt;/b&gt;&lt;br&gt;[HTTP loopback]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#B03030;endFill=1;strokeColor=#B03030;endSize=12;jumpStyle=arc;rounded=0;labelBackgroundColor=#ffffff;exitX=0.2;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.3;entryDx=0;entryDy=0;" edge="1" parent="1" source="idn" target="launcher">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="5a-e22" value="&lt;b&gt;5. Code + code_verifier → tokens&lt;/b&gt;&lt;br&gt;[HTTPS]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#B03030;endFill=1;strokeColor=#B03030;endSize=12;jumpStyle=arc;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="launcher" target="gw">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="5a-e23" value="&lt;b&gt;6. Refresh token → keychain&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#B03030;endFill=1;strokeColor=#B03030;endSize=12;jumpStyle=arc;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="launcher" target="local">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="5a-e24" value="&lt;b&gt;7. Launch; access token via IPC&lt;/b&gt;&lt;br&gt;[named pipe / UDS]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#B03030;endFill=1;strokeColor=#B03030;endSize=12;jumpStyle=arc;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="launcher" target="client">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="5a-e25" value="&lt;b&gt;8. POST /match/tickets (Bearer JWT)&lt;/b&gt;&lt;br&gt;[HTTPS]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#B03030;endFill=1;strokeColor=#B03030;endSize=12;jumpStyle=arc;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="client" target="gw">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="5a-e26" value="&lt;b&gt;9. JWT validated locally, routed&lt;/b&gt;&lt;br&gt;[HTTPS]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#B03030;endFill=1;strokeColor=#B03030;endSize=12;jumpStyle=arc;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="gw" target="mm">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="5a-e27" value="&lt;b&gt;10. Allocate GameServer&lt;/b&gt;&lt;br&gt;[Allocation API]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#B03030;endFill=1;strokeColor=#B03030;endSize=12;jumpStyle=arc;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="mm" target="agc">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="5a-e28" value="&lt;b&gt;11. Token exchange → join ticket (60 s, aud=server)&lt;/b&gt;&lt;br&gt;[RFC 8693]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#B03030;endFill=1;strokeColor=#B03030;endSize=12;jumpStyle=arc;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="mm" target="idn">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="5a-e29" value="&lt;b&gt;12. Match found: endpoint + ticket + reconnect token&lt;/b&gt;&lt;br&gt;[SignalR/WSS]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#B03030;endFill=1;strokeColor=#B03030;endSize=12;jumpStyle=arc;rounded=0;labelBackgroundColor=#ffffff;exitX=0.3;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.2;entryDx=0;entryDy=0;" edge="1" parent="1" source="mm" target="client">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="5a-e30" value="&lt;b&gt;13. UDP handshake + join ticket&lt;/b&gt;&lt;br&gt;[UDP]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#B03030;endFill=1;strokeColor=#B03030;endSize=12;jumpStyle=arc;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="client" target="gs">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n1" value="&lt;b&gt;Security notes&lt;/b&gt;&lt;br&gt;• No embedded webview, no password in the client (RFC 8252)&lt;br&gt;• Access token 10 min, refresh rotates on every use; reuse ⇒ family revoked&lt;br&gt;• Game server validates ticket offline (cached JWKS), checks aud/exp/nonce, derives AEAD key&lt;br&gt;• Gateway rejects tokens on revocation list (Valkey)" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFF8DC;strokeColor=#C9B458;fontColor=#333333;align=left;verticalAlign=top;spacing=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1700" y="850" width="560" height="170" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  </mxfile>

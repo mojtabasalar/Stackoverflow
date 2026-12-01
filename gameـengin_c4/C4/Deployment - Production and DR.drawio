@@ -1,0 +1,162 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device"><diagram id="p7" name="Deployment - Production and DR">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3000" pageHeight="1700" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t" value="[Deployment] Production — multi-AZ primary region + warm-standby DR region" style="text;html=1;align=left;verticalAlign=top;fontSize=22;fontStyle=1;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="20" y="10" width="1600" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="dr" value="&lt;b style=&quot;font-size:14px&quot;&gt;DR Region (warm standby)&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px&quot;&gt;[Scaled-down Kubernetes cluster]&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#444444;fontColor=#222222;align=left;verticalAlign=top;spacing=8;arcSize=12;absoluteArcSize=1;connectable=0;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="1880" y="100" width="780" height="1500" as="geometry" />
+        </mxCell>
+        <mxCell id="prd" value="&lt;b style=&quot;font-size:14px&quot;&gt;Data tier (StatefulSets / operators)&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px&quot;&gt;[spread across AZ-a, AZ-b, AZ-c]&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#444444;fontColor=#222222;align=left;verticalAlign=top;spacing=8;arcSize=12;absoluteArcSize=1;connectable=0;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="840" width="760" height="730" as="geometry" />
+        </mxCell>
+        <mxCell id="prg" value="&lt;b style=&quot;font-size:14px&quot;&gt;Node pool: game-servers&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px&quot;&gt;[Agones Fleet, autoscaled, hostPort UDP]&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#444444;fontColor=#222222;align=left;verticalAlign=top;spacing=8;arcSize=12;absoluteArcSize=1;connectable=0;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="580" width="760" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="prp" value="&lt;b style=&quot;font-size:14px&quot;&gt;Node pool: platform&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px&quot;&gt;[3 AZs, PodDisruptionBudgets, HPA]&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#444444;fontColor=#222222;align=left;verticalAlign=top;spacing=8;arcSize=12;absoluteArcSize=1;connectable=0;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="1010" y="170" width="760" height="380" as="geometry" />
+        </mxCell>
+        <mxCell id="pr" value="&lt;b style=&quot;font-size:14px&quot;&gt;Primary Region&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px&quot;&gt;[Kubernetes cluster across 3 Availability Zones]&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#444444;fontColor=#222222;align=left;verticalAlign=top;spacing=8;arcSize=12;absoluteArcSize=1;connectable=0;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="980" y="100" width="820" height="1500" as="geometry" />
+        </mxCell>
+        <mxCell id="edge" value="&lt;b style=&quot;font-size:14px&quot;&gt;Global Edge&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px&quot;&gt;[GeoDNS + Global LB (health-checked failover), WAF/DDoS, CDN]&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#444444;fontColor=#222222;align=left;verticalAlign=top;spacing=8;arcSize=12;absoluteArcSize=1;connectable=0;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="480" y="100" width="420" height="700" as="geometry" />
+        </mxCell>
+        <mxCell id="dev" value="&lt;b style=&quot;font-size:14px&quot;&gt;Player / Developer Devices&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px&quot;&gt;[Windows 10/11, Ubuntu 22.04+/SteamOS, macOS 13+ — x64 &amp; arm64]&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#444444;fontColor=#222222;align=left;verticalAlign=top;spacing=8;arcSize=12;absoluteArcSize=1;connectable=0;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="40" y="100" width="360" height="700" as="geometry" />
+        </mxCell>
+        <mxCell id="lg" value="&lt;b&gt;Legend&lt;/b&gt;" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFF8DC;strokeColor=#C9B458;fontColor=#333333;align=left;verticalAlign=top;spacing=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="2700" y="20" width="270" height="234" as="geometry" />
+        </mxCell>
+        <mxCell id="lg0" value="Person" style="rounded=1;html=1;fillColor=#083F75;fontColor=#ffffff;strokeColor=#06315C;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="2710" y="50" width="250" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="lg1" value="Software System (in scope)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1061B0;fontColor=#ffffff;strokeColor=#0D5091;arcSize=10;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="2710" y="84" width="250" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="lg2" value="Container" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="2710" y="118" width="250" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="lg3" value="Container (data store)" style="shape=cylinder3;size=14;boundedLbl=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="2710" y="152" width="250" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="lg4" value="Component" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#63BEF2;fontColor=#ffffff;strokeColor=#2086C9;arcSize=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="2710" y="186" width="250" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="lg5" value="External System" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8C8496;fontColor=#ffffff;strokeColor=#736782;arcSize=10;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="2710" y="220" width="250" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="client" value="&lt;b style=&quot;font-size:14px&quot;&gt;Game Client&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: self-contained]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;+ Launcher, Local Store&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="70" y="200" width="300" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="editor" value="&lt;b style=&quot;font-size:14px&quot;&gt;Editor + CLI&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: dev machines]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Build &amp; publish&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="70" y="400" width="300" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="glb" value="&lt;b style=&quot;font-size:14px&quot;&gt;Global Load Balancer&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: GeoDNS, Anycast]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Routes to healthy region; TTL 30 s.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="520" y="200" width="340" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="cdn" value="&lt;b style=&quot;font-size:14px&quot;&gt;CDN&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: multi-PoP]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Builds &amp; patches; origin = Content Storage (both regions).&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="520" y="400" width="340" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="svc" value="&lt;b style=&quot;font-size:14px&quot;&gt;Platform services&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: Deployments, ≥3 replicas]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Gateway, Identity, Player Data, Matchmaking, Content, Portal; Lifecycle (2, leader election).&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="230" width="340" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="mesh" value="&lt;b style=&quot;font-size:14px&quot;&gt;Service Mesh&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: Linkerd]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;mTLS, retries, timeouts.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="1410" y="230" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="obs" value="&lt;b style=&quot;font-size:14px&quot;&gt;Observability&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: OTel, Prometheus, Loki, Grafana]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Also scrapes DR region.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="400" width="700" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="gs" value="&lt;b style=&quot;font-size:14px&quot;&gt;Game Server Fleet&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: Agones GameServers]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Buffer of ready servers; spread across AZs.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="640" width="700" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="pg" value="&lt;b style=&quot;font-size:14px&quot;&gt;PostgreSQL (CloudNativePG)&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: Data Store: primary AZ-a, sync standby AZ-b, replica AZ-c]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Auto failover &lt; 30 s; PITR.&lt;/span&gt;" style="shape=cylinder3;size=14;boundedLbl=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="900" width="340" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="vk" value="&lt;b style=&quot;font-size:14px&quot;&gt;Valkey Cluster&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: Data Store: 3 primaries + 3 replicas]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;AOF every 1 s.&lt;/span&gt;" style="shape=cylinder3;size=14;boundedLbl=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;" vertex="1" parent="1">
+          <mxGeometry x="1410" y="900" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="rmq" value="&lt;b style=&quot;font-size:14px&quot;&gt;RabbitMQ&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: Data Store: 3 nodes, quorum queues]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Raft-replicated queues.&lt;/span&gt;" style="shape=cylinder3;size=14;boundedLbl=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="1090" width="340" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="bao" value="&lt;b style=&quot;font-size:14px&quot;&gt;OpenBao&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: Data Store: 3-node Raft HA]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Auto-unseal via cloud KMS.&lt;/span&gt;" style="shape=cylinder3;size=14;boundedLbl=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;" vertex="1" parent="1">
+          <mxGeometry x="1410" y="1090" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="obj" value="&lt;b style=&quot;font-size:14px&quot;&gt;Object Storage&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: Data Store: regional, versioned]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Content, crash dumps.&lt;/span&gt;" style="shape=cylinder3;size=14;boundedLbl=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="1280" width="700" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="svc2" value="&lt;b style=&quot;font-size:14px&quot;&gt;Platform services&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: min replicas]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Same images &amp; Helm values (GitOps / Argo CD).&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="1920" y="200" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="gs2" value="&lt;b style=&quot;font-size:14px&quot;&gt;Game Server Fleet&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: small buffer]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Scales up on failover.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="2290" y="200" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="pg2" value="&lt;b style=&quot;font-size:14px&quot;&gt;PostgreSQL replica cluster&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: Data Store: CloudNativePG replica]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Streaming + WAL from archive; promote on failover.&lt;/span&gt;" style="shape=cylinder3;size=14;boundedLbl=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;" vertex="1" parent="1">
+          <mxGeometry x="1920" y="450" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="bao2" value="&lt;b style=&quot;font-size:14px&quot;&gt;OpenBao&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: Data Store: restored from Raft snapshot]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Snapshot every 15 min.&lt;/span&gt;" style="shape=cylinder3;size=14;boundedLbl=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;" vertex="1" parent="1">
+          <mxGeometry x="2290" y="450" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="obj2" value="&lt;b style=&quot;font-size:14px&quot;&gt;Object Storage replica&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: Data Store: cross-region replication]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Content copy.&lt;/span&gt;" style="shape=cylinder3;size=14;boundedLbl=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;" vertex="1" parent="1">
+          <mxGeometry x="1920" y="700" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="vault" value="&lt;b style=&quot;font-size:14px&quot;&gt;Backup &amp; Archive Vault&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: Data Store: separate account, Object Lock]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Immutable backups (35 d) + archives.&lt;/span&gt;" style="shape=cylinder3;size=14;boundedLbl=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;" vertex="1" parent="1">
+          <mxGeometry x="2290" y="700" width="330" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="n1" value="&lt;b&gt;Continuity targets&lt;/b&gt;&lt;br&gt;• Platform data: RPO ≤ 5 min, RTO ≤ 30 min&lt;br&gt;• AZ failure: automatic, RPO 0 (sync standby)&lt;br&gt;• Live matches: checkpoint every 5 s; region loss ends matches, players reconnect&lt;br&gt;• Valkey is cache only: rebuilt after failover&lt;br&gt;• 3-2-1 backups, immutable copy; restore drill every quarter; failover game-day twice a year" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFF8DC;strokeColor=#C9B458;fontColor=#333333;align=left;verticalAlign=top;spacing=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1920" y="920" width="700" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="4-De35" value="&lt;b&gt;API calls&lt;/b&gt;&lt;br&gt;[HTTPS]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="client" target="glb">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="4-De36" value="&lt;b&gt;Downloads&lt;/b&gt;&lt;br&gt;[HTTPS]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="client" target="cdn">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="4-De37" value="&lt;b&gt;Active traffic&lt;/b&gt;&lt;br&gt;[HTTPS]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="glb" target="svc">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="4-De38" value="&lt;b&gt;On failover&lt;/b&gt;&lt;br&gt;[HTTPS]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="glb" target="svc2">
+          <mxGeometry relative="1" x="0.0" as="geometry">
+            <Array as="points">
+              <mxPoint x="690" y="60" />
+              <mxPoint x="2085" y="60" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4-De39" value="&lt;b&gt;Gameplay&lt;/b&gt;&lt;br&gt;[UDP]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="client" target="gs">
+          <mxGeometry relative="1" x="0.0" as="geometry">
+            <Array as="points">
+              <mxPoint x="220" y="900" />
+              <mxPoint x="900" y="900" />
+              <mxPoint x="900" y="705" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4-De40" value="&lt;b&gt;Async streaming replication&lt;/b&gt;&lt;br&gt;[TLS]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="pg" target="pg2">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="4-De41" value="&lt;b&gt;Base backups + WAL&lt;/b&gt;&lt;br&gt;[Barman Cloud]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="pg" target="vault">
+          <mxGeometry relative="1" x="0.0" as="geometry">
+            <Array as="points">
+              <mxPoint x="1210" y="1060" />
+              <mxPoint x="1850" y="1060" />
+              <mxPoint x="1850" y="820" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4-De42" value="&lt;b&gt;Replicates&lt;/b&gt;&lt;br&gt;[S3 CRR]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="obj" target="obj2">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="4-De43" value="&lt;b&gt;Raft snapshots&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="bao" target="vault">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="4-De44" value="&lt;b&gt;SQL&lt;/b&gt;&lt;br&gt;[TLS]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="svc" target="pg">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  </mxfile>
