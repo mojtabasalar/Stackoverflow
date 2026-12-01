@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="p0" name="C3_Component - Game Client">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2000" pageHeight="1300" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t" value="C3 — Component: Game Client (Nova Runtime)" style="text;html=1;align=left;verticalAlign=top;fontSize=22;fontStyle=1;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="20" y="10" width="1600" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="b" value="&lt;b style=&quot;font-size:14px&quot;&gt;Game Client&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:11px&quot;&gt;[Container: self-contained .NET 10 app]&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 4;fillColor=none;strokeColor=#666666;fontColor=#333333;align=left;verticalAlign=bottom;spacing=10;arcSize=20;absoluteArcSize=1;connectable=0;" vertex="1" parent="1">
+          <mxGeometry x="300" y="200" width="1260" height="790" as="geometry" />
+        </mxCell>
+        <mxCell id="lg" value="&lt;b&gt;Legend&lt;/b&gt;" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFF8DC;strokeColor=#C9B458;fontColor=#333333;align=left;verticalAlign=top;spacing=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1700" y="20" width="270" height="234" as="geometry" />
+        </mxCell>
+        <mxCell id="lg0" value="Person" style="rounded=1;html=1;fillColor=#083F75;fontColor=#ffffff;strokeColor=#06315C;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1710" y="50" width="250" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="lg1" value="Software System (in scope)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1061B0;fontColor=#ffffff;strokeColor=#0D5091;arcSize=10;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1710" y="84" width="250" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="lg2" value="Container" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1710" y="118" width="250" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="lg3" value="Container (data store)" style="shape=cylinder3;size=14;boundedLbl=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1710" y="152" width="250" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="lg4" value="Component" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#63BEF2;fontColor=#ffffff;strokeColor=#2086C9;arcSize=6;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1710" y="186" width="250" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="lg5" value="External System" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8C8496;fontColor=#ffffff;strokeColor=#736782;arcSize=10;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="1710" y="220" width="250" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="api" value="&lt;b style=&quot;font-size:14px&quot;&gt;Engine API&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Component: C# public API]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Entry point for game code: graphics, physics, network.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#63BEF2;fontColor=#ffffff;strokeColor=#2086C9;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="640" y="240" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="rend" value="&lt;b style=&quot;font-size:14px&quot;&gt;Renderer &amp; RHI&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Component: Vulkan / Metal / D3D12]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Draws each frame through one graphics interface.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#63BEF2;fontColor=#ffffff;strokeColor=#2086C9;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="340" y="520" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="loop" value="&lt;b style=&quot;font-size:14px&quot;&gt;Game Loop&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Component: C#]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Fixed-step simulation; catches errors per system.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#63BEF2;fontColor=#ffffff;strokeColor=#2086C9;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="640" y="520" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="phys" value="&lt;b style=&quot;font-size:14px&quot;&gt;Physics&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Component: BepuPhysics v2]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Pure C#, same on every OS.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#63BEF2;fontColor=#ffffff;strokeColor=#2086C9;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="940" y="520" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="net" value="&lt;b style=&quot;font-size:14px&quot;&gt;Network Client&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Component: UDP]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Sends inputs, applies server state, auto-reconnect.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#63BEF2;fontColor=#ffffff;strokeColor=#2086C9;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="520" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="pal" value="&lt;b style=&quot;font-size:14px&quot;&gt;Platform Layer&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Component: SDL3]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Window, input, files for Windows, Linux, macOS.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#63BEF2;fontColor=#ffffff;strokeColor=#2086C9;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="340" y="800" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="jrnl" value="&lt;b style=&quot;font-size:14px&quot;&gt;Offline Queue&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Component: SQLite]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Keeps changes while offline, syncs later.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#63BEF2;fontColor=#ffffff;strokeColor=#2086C9;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="940" y="800" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="auth" value="&lt;b style=&quot;font-size:14px&quot;&gt;Auth Client&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Component: OIDC + PKCE]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Login in system browser; token in OS keychain.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#63BEF2;fontColor=#ffffff;strokeColor=#2086C9;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="800" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="ply" value="&lt;b style=&quot;font-size:14px&quot;&gt;Player&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Person]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;&lt;/span&gt;" style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#083F75;strokeColor=#06315C;fontColor=#ffffff;shape=mxgraph.c4.person2;align=center;metaEdit=1;points=[[0.5,0,0],[1,0.5,0],[1,0.75,0],[0.75,1,0],[0.5,1,0],[0.25,1,0],[0,0.75,0],[0,0.5,0]];resizable=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="785" width="200" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="gs" value="&lt;b style=&quot;font-size:14px&quot;&gt;Game Server&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: Container]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Authoritative simulation.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="1700" y="520" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="os" value="&lt;b style=&quot;font-size:14px&quot;&gt;OS &amp; GPU Drivers&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[External System]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Vulkan, Metal, D3D12.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#8C8496;fontColor=#ffffff;strokeColor=#736782;arcSize=10;" vertex="1" parent="1">
+          <mxGeometry x="340" y="1080" width="260" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="apis" value="&lt;b style=&quot;font-size:14px&quot;&gt;Game Backend API&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: Container]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Saves and profile.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="940" y="1080" width="260" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="idn" value="&lt;b style=&quot;font-size:14px&quot;&gt;Identity Service&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;[Container: Container]&lt;/span&gt;&lt;br&gt;&lt;br&gt;&lt;span style=&quot;font-size:10px&quot;&gt;Issues tokens.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;fontColor=#ffffff;strokeColor=#0E7DAD;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="1080" width="260" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="C3_e22" value="&lt;b&gt;Keyboard, mouse, gamepad&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="ply" target="pal">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="C3_e23" value="&lt;b&gt;Registers game systems&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="api" target="loop">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="C3_e24" value="&lt;b&gt;Sends &amp; receives state&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="api" target="net">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="C3_e25" value="&lt;b&gt;Renders frame&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="loop" target="rend">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="C3_e26" value="&lt;b&gt;Steps physics&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="loop" target="phys">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="C3_e27" value="&lt;b&gt;Input &amp; timing&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="loop" target="pal">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="C3_e28" value="&lt;b&gt;Gets window surface&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="rend" target="pal">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="C3_e29" value="&lt;b&gt;Queues while offline&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="net" target="jrnl">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="C3_e30" value="&lt;b&gt;Gets token&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="net" target="auth">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="C3_e31" value="&lt;b&gt;Inputs &amp; state&lt;/b&gt;&lt;br&gt;[UDP]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="net" target="gs">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="C3_e32" value="&lt;b&gt;OS &amp; GPU calls&lt;/b&gt;" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="pal" target="os">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="C3_e33" value="&lt;b&gt;Syncs changes&lt;/b&gt;&lt;br&gt;[HTTPS]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="jrnl" target="apis">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="C3_e34" value="&lt;b&gt;Logs in&lt;/b&gt;&lt;br&gt;[HTTPS]" style="endArrow=blockThin;html=1;fontSize=10;fontColor=#404040;endFill=1;strokeColor=#828282;endSize=12;jumpStyle=arc;jumpSize=12;rounded=0;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="auth" target="idn">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

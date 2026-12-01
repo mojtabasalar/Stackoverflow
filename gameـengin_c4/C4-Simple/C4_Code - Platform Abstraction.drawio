@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="p0" name="C4_Code - Platform Abstraction">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2100" pageHeight="1250" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t" value="C4 — Code: platform abstraction in Nova Runtime (how one codebase runs on 3 OSes)" style="text;html=1;align=left;verticalAlign=top;fontSize=22;fontStyle=1;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="20" y="10" width="1600" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="fac" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center&quot;&gt;&lt;b&gt;PlatformServicesFactory&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px&quot;&gt;+ Create(): Engine&lt;br&gt;- PickGraphics(): IGraphicsDevice&lt;br&gt;- PickTokenStore(): ISecureTokenStore&lt;br&gt;&lt;i&gt;uses OperatingSystem.IsWindows() / IsMacOS() / IsLinux()&lt;/i&gt;&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="90" width="380" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="eng" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center&quot;&gt;&lt;b&gt;Engine&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px&quot;&gt;- graphics: IGraphicsDevice&lt;br&gt;- physics: IPhysicsWorld&lt;br&gt;- tokens: ISecureTokenStore&lt;br&gt;+ Run(game: IGame): void&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="500" y="90" width="300" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="ig" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center&quot;&gt;&lt;i&gt;«interface»&lt;/i&gt;&lt;br&gt;&lt;b&gt;IGraphicsDevice&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px&quot;&gt;+ CreateBuffer(desc): IBuffer&lt;br&gt;+ CreateTexture(desc): ITexture&lt;br&gt;+ Submit(cmds: ICommandList)&lt;br&gt;+ Present()&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="80" y="420" width="320" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="ip" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center&quot;&gt;&lt;i&gt;«interface»&lt;/i&gt;&lt;br&gt;&lt;b&gt;IPhysicsWorld&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px&quot;&gt;+ AddBody(desc): BodyHandle&lt;br&gt;+ Step(dt: float)&lt;br&gt;+ Raycast(ray): Hit?&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="700" y="420" width="320" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="it" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center&quot;&gt;&lt;i&gt;«interface»&lt;/i&gt;&lt;br&gt;&lt;b&gt;ISecureTokenStore&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px&quot;&gt;+ Save(key, token)&lt;br&gt;+ Load(key): string?&lt;br&gt;+ Delete(key)&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1450" y="420" width="320" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="vk" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center&quot;&gt;&lt;b&gt;VulkanDevice&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px&quot;&gt;Windows, Linux&lt;br&gt;Nova.Graphics.Vulkan&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="780" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="mt" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center&quot;&gt;&lt;b&gt;MetalDevice&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px&quot;&gt;macOS&lt;br&gt;Nova.Graphics.Metal&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="290" y="780" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="bp" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center&quot;&gt;&lt;b&gt;BepuPhysicsWorld&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px&quot;&gt;all OSes (pure C#)&lt;br&gt;Nova.Physics.Bepu&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="750" y="780" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="dp" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center&quot;&gt;&lt;b&gt;DpapiTokenStore&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px&quot;&gt;Windows&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1240" y="780" width="220" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="kc" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center&quot;&gt;&lt;b&gt;KeychainTokenStore&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px&quot;&gt;macOS&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1500" y="780" width="220" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ls" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center&quot;&gt;&lt;b&gt;LibSecretTokenStore&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;&gt;&lt;p style=&quot;margin:0 0 0 6px&quot;&gt;Linux&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1760" y="780" width="220" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="C4_e12" value="&lt;b&gt;creates&lt;/b&gt;" style="endArrow=open;dashed=1;html=1;endSize=10;strokeColor=#555555;fontSize=10;labelBackgroundColor=#ffffff;rounded=0;" edge="1" parent="1" source="fac" target="eng">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="C4_e13" value="&lt;b&gt;uses&lt;/b&gt;" style="endArrow=open;dashed=1;html=1;endSize=10;strokeColor=#555555;fontSize=10;labelBackgroundColor=#ffffff;rounded=0;" edge="1" parent="1" source="eng" target="ig">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="C4_e14" value="&lt;b&gt;uses&lt;/b&gt;" style="endArrow=open;dashed=1;html=1;endSize=10;strokeColor=#555555;fontSize=10;labelBackgroundColor=#ffffff;rounded=0;" edge="1" parent="1" source="eng" target="ip">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="C4_e15" value="&lt;b&gt;uses&lt;/b&gt;" style="endArrow=open;dashed=1;html=1;endSize=10;strokeColor=#555555;fontSize=10;labelBackgroundColor=#ffffff;rounded=0;" edge="1" parent="1" source="eng" target="it">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="C4_e16" value="&lt;b&gt;&lt;/b&gt;" style="endArrow=block;endFill=0;dashed=1;html=1;endSize=14;strokeColor=#555555;rounded=0;" edge="1" parent="1" source="vk" target="ig">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="C4_e17" value="&lt;b&gt;&lt;/b&gt;" style="endArrow=block;endFill=0;dashed=1;html=1;endSize=14;strokeColor=#555555;rounded=0;" edge="1" parent="1" source="mt" target="ig">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="C4_e18" value="&lt;b&gt;&lt;/b&gt;" style="endArrow=block;endFill=0;dashed=1;html=1;endSize=14;strokeColor=#555555;rounded=0;" edge="1" parent="1" source="bp" target="ip">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="C4_e19" value="&lt;b&gt;&lt;/b&gt;" style="endArrow=block;endFill=0;dashed=1;html=1;endSize=14;strokeColor=#555555;rounded=0;" edge="1" parent="1" source="dp" target="it">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="C4_e20" value="&lt;b&gt;&lt;/b&gt;" style="endArrow=block;endFill=0;dashed=1;html=1;endSize=14;strokeColor=#555555;rounded=0;" edge="1" parent="1" source="kc" target="it">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="C4_e21" value="&lt;b&gt;&lt;/b&gt;" style="endArrow=block;endFill=0;dashed=1;html=1;endSize=14;strokeColor=#555555;rounded=0;" edge="1" parent="1" source="ls" target="it">
+          <mxGeometry relative="1" x="0.0" as="geometry" />
+        </mxCell>
+        <mxCell id="n" value="&lt;b&gt;Notation&lt;/b&gt;&lt;br&gt;Blue = interface, yellow = class&lt;br&gt;Dashed arrow with hollow head = implements&lt;br&gt;Dashed open arrow = uses / creates&lt;br&gt;&lt;br&gt;Game code depends only on interfaces. Each implementation ships in its own NuGet assembly, so adding an OS means adding one assembly." style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#FFF8DC;strokeColor=#C9B458;fontColor=#333333;align=left;verticalAlign=top;spacing=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="80" y="960" width="560" height="160" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
